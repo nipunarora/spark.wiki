@@ -1,3 +1,3 @@
-***Dynaimc Broadcast Variables Update***
+# Dynamic
 
 Broadcast variables are often used 
