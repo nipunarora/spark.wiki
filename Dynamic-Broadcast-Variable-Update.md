@@ -1,1 +1,3 @@
-Welcome to the spark wiki!
+***Dynaimc Broadcast Variables Update***
+
+Broadcast variables are often used 
