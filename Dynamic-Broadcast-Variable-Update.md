@@ -25,9 +25,9 @@ Key-points
 Use case
 ========
 
-In this section, I describe a use-case for dynamic broadcast model update. We have used this feature for the past year for a streaming log analysis solution, where we are generating models from log sources. 
+In this section, I describe a use-case for a dynamic broadcast model update. We have used this feature for the past year for a streaming log analysis solution, where we are generating models from log sources. 
 
-The analysis is divided into two stages: an offline (non-streaming) which runs periodically to generate updated models, and an online (streaming stage), which processes incoming logs in real-time based on the models learned offline. The models are stored in broadcast variables and used in each worker.
+The analysis is divided into two stages: an offline (non-streaming) which runs periodically to generate updated models, and an online (streaming stage), which processes incoming logs in real-time based on the models learned offline. The models are stored in broadcast variables and used during the streaming process. 
 
 <a name="design"/>
 
